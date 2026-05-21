@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop · PakistanCreates</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <a class="top-brand" href="index.html">PakistanCreates</a>
+      <form class="top-search" action="#" method="get">
+        <input type="search" name="q" placeholder="Search for products" autocomplete="off" />
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+      <div class="top-actions">
+        <a class="top-link" href="shop.html">Shops</a>
+        <a class="button button-primary" href="about.html">Open a shop</a>
+        <a class="top-link" href="login.html">Login</a>
+        <a class="cart-link" href="#">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="container search-results-message" aria-live="polite"></div>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Shop our curated collection</p>
+          <h1>Handmade goods from Pakistan’s best creative makers.</h1>
+          <p class="hero-copy">Explore categories, discover best sellers, and find unique gifts across stationery, home decor, fashion, and more.</p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#products">View Products</a>
+            <a class="button button-outline" href="about.html">How it works</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/kids.jpg" alt="Shop handmade goods" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="products">
+      <div class="container section-header">
+        <div>
+          <p class="eyebrow">Shop by Category</p>
+          <h2>Find products by category</h2>
+        </div>
+      </div>
+      <div class="category-grid">
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/women/bags/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/bages.jpg" alt="Bags" />
+            <h3>Bags</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/home-decor/candles-home-fragrances/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/candles_1-1.jpg" alt="Candles & Home Fragrances" />
+            <h3>Candles & Home Fragrances</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/women/clothing-women/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/women_1-1.jpg" alt="Clothing" />
+            <h3>Clothing</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/men/health-and-beauty/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/health-care.jpg" alt="Health and Beauty" />
+            <h3>Health and Beauty</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/home-decor/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/home-decor.jpg" alt="Home Decor" />
+            <h3>Home Decor</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/women/jewelry/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/jewelry-2.jpg" alt="Jewelry" />
+            <h3>Jewelry</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/kids/kids-accessories/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/kids.jpg" alt="Kids Accessories" />
+            <h3>Kids Accessories</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/women/shoes-women/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/shoes.jpg" alt="Shoes" />
+            <h3>Shoes</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/women/health-and-beauty-women/skincare-health-and-beauty-women/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/skincare.jpg" alt="Skincare" />
+            <h3>Skincare</h3>
+          </a>
+        </article>
+        <article class="category-card">
+          <a href="https://pakistancreates.com/product-category/stationery/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/stationary.jpg" alt="Stationery" />
+            <h3>Stationery</h3>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section featured">
+      <div class="container section-header">
+        <div>
+          <p class="eyebrow">Popular Items</p>
+          <h2>Best selling products</h2>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/diyas-scented-candle/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/q2.jpeg" alt="Diyas – Scented Candle" />
+            <h3>Diyas – Scented Candle</h3>
+            <p class="price">PKR 120</p>
+            <p class="vendor">Bayberry Candles</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/black-jounral/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/bj.jpg" alt="Black Journal" />
+            <h3>Black Journal</h3>
+            <p class="price">PKR 465 – PKR 995</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/customized-bookmarks/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Bookmarks-3-Custom.png" alt="Customized Bookmarks" />
+            <h3>Customized Bookmarks</h3>
+            <p class="price">PKR 150</p>
+            <p class="vendor">Scape</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/mini-embroidered-letter-hoop/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/09/images-7-4.jpg" alt="Pack of 2 Mini Embroidered Letter Hoop" />
+            <h3>Pack of 2 Mini Embroidered Letter Hoop</h3>
+            <p class="price">PKR 800</p>
+            <p class="vendor">The Aesthetic Spot</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/islamic-fridge-magnets/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/IMG_20211207_205405_084.jpg" alt="Islamic Fridge Magnets" />
+            <h3>Islamic Fridge Magnets</h3>
+            <p class="price">PKR 450</p>
+            <p class="vendor">The Art Cave</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/colorful-bookmarks/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/IMG_7704.jpg" alt="Colorful Bookmarks" />
+            <h3>Colorful Bookmarks</h3>
+            <p class="price">PKR 75</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/kraft-journal/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2023/02/10173156/Kraft-Journal-1.jpg" alt="Kraft Journal" />
+            <h3>Kraft Journal</h3>
+            <p class="price">PKR 320 – PKR 695</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/aesthetic-matte-vintage-stickers-sheets-for-journaling/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2022/10/29095823/Untitled103_20221029095711.jpg" alt="Aesthetic Matte Vintage Stickers Sheets for Journaling" />
+            <h3>Aesthetic Matte Vintage Stickers Sheets for Journaling</h3>
+            <p class="price">PKR 510 PKR 400</p>
+            <p class="vendor">Printsout.Pk</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/bubble-candles/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/08/Bubble-candle.jpg" alt="Bubble Candles" />
+            <h3>Bubble Candles</h3>
+            <p class="price">PKR 280</p>
+            <p class="vendor">The Candle Shop Pk</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/travelers-leather-journal/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/IMG_5152-scaled.jpg" alt="Traveler’s Journal" />
+            <h3>Traveler’s Journal</h3>
+            <p class="price">PKR 2,200 PKR 1,800</p>
+            <p class="vendor">The Sunflower Girl</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/tri-journal/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/IMG_7705.jpg" alt="Tri-journal" />
+            <h3>Tri-journal</h3>
+            <p class="price">PKR 1,175</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/blank-notebook/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/10/3-6-scaled.jpg" alt="Blank Notebook | Medium" />
+            <h3>Blank Notebook | Medium</h3>
+            <p class="price">PKR 300</p>
+            <p class="vendor">The Sunflower Girl</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/white-gel-pen/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2023/02/09154710/311144699_474350498084472_2982506009839668383_n.jpg" alt="White Gel Pen" />
+            <h3>White Gel Pen</h3>
+            <p class="price">PKR 235</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/35-vintage-postal-stickers/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2023/02/09154746/327631198_568979821770875_6460433358272310913_n.jpg" alt="35 Vintage Postal Stickers" />
+            <h3>35 Vintage Postal Stickers</h3>
+            <p class="price">PKR 185</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/kaolin-clay-and-coconut-milk-cleansing-clay-bar/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Kaolin-Clay-and-Coconut-Milk-Cleansing-Clay-Bar.jpg" alt="Kaolin Clay and Coconut Milk Cleansing Clay Bar" />
+            <h3>Kaolin Clay and Coconut Milk Cleansing Clay Bar</h3>
+            <p class="price">PKR 800</p>
+            <p class="vendor">Primal Hair and Skincare</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/vintage-pakistani-stamps-21/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2023/05/15122433/Vintage-Pakistani-Stamps-211.jpg" alt="Vintage Pakistani Stamps (21)" />
+            <h3>Vintage Pakistani Stamps (21)</h3>
+            <p class="price">PKR 225</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/aquamarine-bath-bomb/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/Aquamarine.jpg" alt="Aquamarine-Bath Bomb" />
+            <h3>Aquamarine-Bath Bomb</h3>
+            <p class="price">PKR 500 – PKR 1,800</p>
+            <p class="vendor">Hävitä by Afsheen</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/kraft-and-white-journal/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/08/279090717_141798725076051_5905889714170344228_n-1.jpg" alt="Kraft And White Journal" />
+            <h3>Kraft And White Journal</h3>
+            <p class="price">PKR 895</p>
+            <p class="vendor">The Stationery Mail</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/blank-notebook/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/10/3-6-scaled.jpg" alt="Blank Notebook | Medium" />
+            <h3>Blank Notebook | Medium</h3>
+            <p class="price">PKR 300</p>
+            <p class="vendor">The Sunflower Girl</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/travelers-leather-journal/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/IMG_5152-scaled.jpg" alt="Traveler’s Journal" />
+            <h3>Traveler’s Journal</h3>
+            <p class="price">PKR 2,200 PKR 1,800</p>
+            <p class="vendor">The Sunflower Girl</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/dried-roses-opal-resin-coasters/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/11/images-3-3.jpg" alt="Dried Roses Opal Resin Coasters" />
+            <h3>Dried Roses Opal Resin Coasters</h3>
+            <p class="price">PKR 800</p>
+            <p class="vendor">res_ourney</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/qismat-scented-candle-grand-oud/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/Qismat-1.jpg" alt="Qismat – Scented Candle (Grand Ood)" />
+            <h3>Qismat – Scented Candle (Grand Ood)</h3>
+            <p class="price">PKR 3,300 PKR 2,600</p>
+            <p class="vendor">Charm Natural</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/ehsaas-scented-candle-bakhoor/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/Ehsaas-1.jpg" alt="Ehsas – Scented Candle (Bakhoor)" />
+            <h3>Ehsas – Scented Candle (Bakhoor)</h3>
+            <p class="price">PKR 3,300 PKR 2,600</p>
+            <p class="vendor">Charm Natural</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/lavender-hand-nail-cream/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/Lavender-Hand-amp-Nail-Cream.jpg" alt="Lavender Hand &amp; Nail Cream" />
+            <h3>Lavender Hand &amp; Nail Cream</h3>
+            <p class="price">PKR 900 PKR 600</p>
+            <p class="vendor">Charm Natural</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/wrinkled-velvet/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Wrinkled-velvet.jpg" alt="Wrinkled velvet" />
+            <h3>Wrinkled velvet</h3>
+            <p class="price">PKR 2,500</p>
+            <p class="vendor">res_ourney</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/islamic-fridge-magnets/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/IMG_20211207_205405_084.jpg" alt="Islamic Fridge Magnets" />
+            <h3>Islamic Fridge Magnets</h3>
+            <p class="price">PKR 450</p>
+            <p class="vendor">The Art Cave</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/3-tier-dry-fruit-tray/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/3-Tier-Dry-fruit-tray-1.jpg" alt="3 Tier Dry fruit tray" />
+            <h3>3 Tier Dry fruit tray</h3>
+            <p class="price">PKR 5,500 PKR 5,200</p>
+            <p class="vendor">res_ourney</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/blue-sequinned-vanity-tray/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Blue-Sequinned-Vanity-Tray.jpg" alt="Blue Sequinned Vanity Tray" />
+            <h3>Blue Sequinned Vanity Tray</h3>
+            <p class="price"></p>
+            <p class="vendor">res_ourney</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/mini-flower-bouquet/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2023/05/06220829/Untitled-design-1.jpg" alt="‘Little peonies’- Mini flower bouquet (Eid gift)" />
+            <h3>‘Little peonies’- Mini flower bouquet (Eid gift)</h3>
+            <p class="price">PKR 2,500</p>
+            <p class="vendor">Craft a Happy Life</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/spring-garden-shirt/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Spring-garden-shirt-Custom.jpeg" alt="Spring Garden Shirt" />
+            <h3>Spring Garden Shirt</h3>
+            <p class="price">PKR 1,599</p>
+            <p class="vendor">Sarah N Design Studio</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/junk-mail/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2024/12/03221847/WhatsApp-Image-2024-12-03-at-10.16.21-PM.jpeg" alt="Junk Mail" />
+            <h3>Junk Mail</h3>
+            <p class="price">PKR 500 PKR 300</p>
+            <p class="vendor">The Sunflower Girl</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/harry-potter-quotes-banners/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Harry-Potter-Quotes-Banners.jpg" alt="Harry Potter Quotes Banners" />
+            <h3>Harry Potter Quotes Banners</h3>
+            <p class="price">PKR 250</p>
+            <p class="vendor">Craft a Happy Life</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/line-art-coasters/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Line-art-coasters-1.jpg" alt="Line art coasters" />
+            <h3>Line art coasters</h3>
+            <p class="price">PKR 1,800 PKR 1,500</p>
+            <p class="vendor">res_ourney</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/color-play-mug/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Color-play-Mug.jpeg" alt="Color Play Mug" />
+            <h3>Color Play Mug</h3>
+            <p class="price">PKR 1,000</p>
+            <p class="vendor">Naqsh by Hunar</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/delicate-mandala-art-hand-painted-glass/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/9-4.jpg" alt="Delicate Mandala Art Hand-Painted Glass" />
+            <h3>Delicate Mandala Art Hand-Painted Glass</h3>
+            <p class="price">PKR 700</p>
+            <p class="vendor">Naqsh by Hunar</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/cosy-birdies-stickers/">
+            <img src="https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/20210813_134923.jpg" alt="Cosy Birdies Stickers" />
+            <h3>Cosy Birdies Stickers</h3>
+            <p class="price">PKR 250 PKR 200</p>
+            <p class="vendor">Sheepish Artist</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section featured">
+      <div class="container section-header">
+        <div>
+          <p class="eyebrow">All Products</p>
+          <h2>Full product catalogue</h2>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/crochet-fingerless-gloves-4/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2026/01/15062535/1_20260115_062459_0000.jpg" alt="Crochet Fingerless Gloves" />
+            <h3>Crochet Fingerless Gloves</h3>
+            <p class="price">PKR 1,250</p>
+            <p class="vendor">Dazzling Threads</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/raining-autumn-leaves/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/22215526/3E1B3828-9C4F-4118-B7C1-8A5A81935F3A.jpeg" alt="Raining Autumn Leaves" />
+            <h3>Raining Autumn Leaves</h3>
+            <p class="price">PKR 30,000 PKR 25,000</p>
+            <p class="vendor">Sam Paints In Oil</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/sutrangi-cross-body/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105856/Sling-.jpg" alt="Sutrangi Cross Body" />
+            <h3>Sutrangi Cross Body</h3>
+            <p class="price">PKR 1,500</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/key-holder-2/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/07095732/WhatsApp-Image-2025-11-04-at-18.17.48_75621cc3.jpg" alt="Key Holder" />
+            <h3>Key Holder</h3>
+            <p class="price">PKR 1,750</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/read-ease-book-holder/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/07095612/WhatsApp-Image-2025-11-05-at-10.24.14_2fe3bb14.jpg" alt="Read Ease Book Holder" />
+            <h3>Read Ease Book Holder</h3>
+            <p class="price">PKR 2,200</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/hand-puppets-set-of-5/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/07095449/Hand-Puppet-set-1.jpg" alt="Hand Puppets (Set of 5)" />
+            <h3>Hand Puppets (Set of 5)</h3>
+            <p class="price">PKR 1,200</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/fusion-bag/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105731/New-Bag-pic-.jpg" alt="Fusion Bag" />
+            <h3>Fusion Bag</h3>
+            <p class="price">PKR 1,500</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/rangrez-tote/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105603/Rangrez-Bag-Pic-.jpg" alt="Rangrez Tote" />
+            <h3>Rangrez Tote</h3>
+            <p class="price">PKR 1,800</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/loom-note-laptop-bag/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105125/Loom-Note.jpg" alt="Loom Note – Laptop Bag" />
+            <h3>Loom Note – Laptop Bag</h3>
+            <p class="price">PKR 1,000</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/cosmetic-bag-medium/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27103124/bag.jpg" alt="Cosmetic Bag ( Medium)" />
+            <h3>Cosmetic Bag ( Medium)</h3>
+            <p class="price">PKR 1,200</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/bohemian-storage-bag-square/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27103324/large-cosmetic-bag-.jpg" alt="Bohemian Storage Bag ( Square)" />
+            <h3>Bohemian Storage Bag ( Square)</h3>
+            <p class="price">PKR 1,200</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/cosmetic-bag-small/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27103022/WhatsApp-Image-2025-10-24-at-12.01.14_5e880e3d.jpg" alt="Cosmetic Bag ( Small)" />
+            <h3>Cosmetic Bag ( Small)</h3>
+            <p class="price">PKR 850</p>
+            <p class="vendor">Alif Laila</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/undated-weekly-journals/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/06014228/7.jpg" alt="Undated Weekly Journals" />
+            <h3>Undated Weekly Journals</h3>
+            <p class="price">PKR 5,300</p>
+            <p class="vendor">Art By Taqwa</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/peachtober-i-stickers/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/06023637/IMG-20251206-WA0053.jpg" alt="Peachtober I Stickers" />
+            <h3>Peachtober I Stickers</h3>
+            <p class="price">PKR 500</p>
+            <p class="vendor">Art By Taqwa</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/greeting-cards-set-of-5/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/06032057/card-set.jpg" alt="Greeting Cards Set of 5" />
+            <h3>Greeting Cards Set of 5</h3>
+            <p class="price">PKR 1,750</p>
+            <p class="vendor">Art By Taqwa</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/pawpal-markie-polymer-clay-bookmark/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/02132602/122.jpg" alt="PawPal Markie – Polymer Clay Bookmark" />
+            <h3>PawPal Markie – Polymer Clay Bookmark</h3>
+            <p class="price">PKR 2,000</p>
+            <p class="vendor">Craft a Happy Life</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/color-me-proud-graduation-gift/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/02134612/123-1.jpg" alt="Color Me Proud – Graduation Gift" />
+            <h3>Color Me Proud – Graduation Gift</h3>
+            <p class="price">PKR 15,000</p>
+            <p class="vendor">Craft a Happy Life</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="https://pakistancreates.com/product/cups-of-togetherness-matching-keychains/">
+            <img src="https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/02135425/18.jpg" alt="Cups of Togetherness – Matching Keychains" />
+            <h3>Cups of Togetherness – Matching Keychains</h3>
+            <p class="price">PKR 4,000</p>
+            <p class="vendor">Craft a Happy Life</p>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">PakistanCreates</a>
+        <p>26-F, Main Market, Gulberg II, Lahore. P.O. Box 54000</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About us</a>
+        <a href="#footer">Privacy Policy</a>
+        <a href="#footer">FAQs</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/Pakistan-Creates-109447274744157">Facebook</a>
+        <a href="https://www.instagram.com/pakistancreates/">Instagram</a>
+        <a href="https://www.youtube.com/channel/UCKPFOBxt7SptecrZdF6DXHA">YouTube</a>
+      </div>
+    </div>
+    <p class="footer-copy">Copyright © 2024 FiveRivers Technologies</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

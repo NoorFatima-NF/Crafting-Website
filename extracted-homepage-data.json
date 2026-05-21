@@ -1,0 +1,436 @@
+{
+  "categories": [
+    {
+      "title": "Bags",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/women/bags/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/bages.jpg"
+    },
+    {
+      "title": "Candles &amp; Home Fragrances",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/home-decor/candles-home-fragrances/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/candles_1-1.jpg"
+    },
+    {
+      "title": "Clothing",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/women/clothing-women/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/women_1-1.jpg"
+    },
+    {
+      "title": "Health and Beauty",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/men/health-and-beauty/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/health-care.jpg"
+    },
+    {
+      "title": "Home Decor",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/home-decor/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/home-decor.jpg"
+    },
+    {
+      "title": "Jewelry",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/women/jewelry/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/jewelry-2.jpg"
+    },
+    {
+      "title": "Kids Accessories",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/kids/kids-accessories/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/kids.jpg"
+    },
+    {
+      "title": "Shoes",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/women/shoes-women/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/shoes.jpg"
+    },
+    {
+      "title": "Skincare",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/women/health-and-beauty-women/skincare-health-and-beauty-women/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/skincare.jpg"
+    },
+    {
+      "title": "Stationery",
+      "url": "window.location.href=\"https://pakistancreates.com/product-category/stationery/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/stationary.jpg"
+    }
+  ],
+  "best_selling": [
+    {
+      "title": "Diyas &#8211; Scented Candle",
+      "url": "window.location.href=\"https://pakistancreates.com/product/diyas-scented-candle/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/q2.jpeg",
+      "vendor": "Bayberry Candles",
+      "price": "PKR 120"
+    },
+    {
+      "title": "Black Journal",
+      "url": "window.location.href=\"https://pakistancreates.com/product/black-jounral/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/bj.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 465 &ndash; PKR 995"
+    },
+    {
+      "title": "Customized Bookmarks",
+      "url": "window.location.href=\"https://pakistancreates.com/product/customized-bookmarks/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Bookmarks-3-Custom.png",
+      "vendor": "Scape",
+      "price": "PKR 150"
+    },
+    {
+      "title": "Pack of 2 Mini Embroidered Letter Hoop",
+      "url": "window.location.href=\"https://pakistancreates.com/product/mini-embroidered-letter-hoop/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/09/images-7-4.jpg",
+      "vendor": "The Aesthetic Spot",
+      "price": "PKR 800"
+    },
+    {
+      "title": "Islamic Fridge Magnets",
+      "url": "window.location.href=\"https://pakistancreates.com/product/islamic-fridge-magnets/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/IMG_20211207_205405_084.jpg",
+      "vendor": "The Art Cave",
+      "price": "PKR 450"
+    },
+    {
+      "title": "Colorful Bookmarks",
+      "url": "window.location.href=\"https://pakistancreates.com/product/colorful-bookmarks/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/IMG_7704.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 75"
+    },
+    {
+      "title": "Kraft Journal",
+      "url": "window.location.href=\"https://pakistancreates.com/product/kraft-journal/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2023/02/10173156/Kraft-Journal-1.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 320 &ndash; PKR 695"
+    },
+    {
+      "title": "Aesthetic Matte Vintage Stickers Sheets for Journaling",
+      "url": "window.location.href=\"https://pakistancreates.com/product/aesthetic-matte-vintage-stickers-sheets-for-journaling/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2022/10/29095823/Untitled103_20221029095711.jpg",
+      "vendor": "Printsout.Pk",
+      "price": "PKR 510 PKR 400"
+    },
+    {
+      "title": "Bubble Candles",
+      "url": "window.location.href=\"https://pakistancreates.com/product/bubble-candles/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/08/Bubble-candle.jpg",
+      "vendor": "The Candle Shop Pk",
+      "price": "PKR 280"
+    },
+    {
+      "title": "Traveler’s Journal",
+      "url": "window.location.href=\"https://pakistancreates.com/product/travelers-leather-journal/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/IMG_5152-scaled.jpg",
+      "vendor": "The Sunflower Girl",
+      "price": "PKR 2,200 PKR 1,800"
+    },
+    {
+      "title": "Tri-journal",
+      "url": "window.location.href=\"https://pakistancreates.com/product/tri-journal/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/IMG_7705.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 1,175"
+    },
+    {
+      "title": "Blank Notebook | Medium",
+      "url": "window.location.href=\"https://pakistancreates.com/product/blank-notebook/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/10/3-6-scaled.jpg",
+      "vendor": "The Sunflower Girl",
+      "price": "PKR 300"
+    },
+    {
+      "title": "White Gel Pen",
+      "url": "window.location.href=\"https://pakistancreates.com/product/white-gel-pen/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2023/02/09154710/311144699_474350498084472_2982506009839668383_n.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 235"
+    },
+    {
+      "title": "35 Vintage Postal Stickers",
+      "url": "window.location.href=\"https://pakistancreates.com/product/35-vintage-postal-stickers/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2023/02/09154746/327631198_568979821770875_6460433358272310913_n.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 185"
+    },
+    {
+      "title": "Kaolin Clay and Coconut Milk Cleansing Clay Bar",
+      "url": "window.location.href=\"https://pakistancreates.com/product/kaolin-clay-and-coconut-milk-cleansing-clay-bar/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Kaolin-Clay-and-Coconut-Milk-Cleansing-Clay-Bar.jpg",
+      "vendor": "Primal Hair and Skincare",
+      "price": "PKR 800"
+    },
+    {
+      "title": "Vintage Pakistani Stamps (21)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/vintage-pakistani-stamps-21/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2023/05/15122433/Vintage-Pakistani-Stamps-211.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 225"
+    },
+    {
+      "title": "Aquamarine-Bath Bomb",
+      "url": "window.location.href=\"https://pakistancreates.com/product/aquamarine-bath-bomb/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/Aquamarine.jpg",
+      "vendor": "Hävitä by Afsheen",
+      "price": "PKR 500 &ndash; PKR 1,800"
+    },
+    {
+      "title": "Kraft And White Journal",
+      "url": "window.location.href=\"https://pakistancreates.com/product/kraft-and-white-journal/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/08/279090717_141798725076051_5905889714170344228_n-1.jpg",
+      "vendor": "The Stationery Mail",
+      "price": "PKR 895"
+    },
+    {
+      "title": "Blank Notebook | Medium",
+      "url": "window.location.href=\"https://pakistancreates.com/product/blank-notebook/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/10/3-6-scaled.jpg",
+      "vendor": "The Sunflower Girl",
+      "price": "PKR 300"
+    },
+    {
+      "title": "Traveler’s Journal",
+      "url": "window.location.href=\"https://pakistancreates.com/product/travelers-leather-journal/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/IMG_5152-scaled.jpg",
+      "vendor": "The Sunflower Girl",
+      "price": "PKR 2,200 PKR 1,800"
+    },
+    {
+      "title": "Dried Roses Opal Resin Coasters",
+      "url": "window.location.href=\"https://pakistancreates.com/product/dried-roses-opal-resin-coasters/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/11/images-3-3.jpg",
+      "vendor": "res_ourney",
+      "price": "PKR 800"
+    },
+    {
+      "title": "Qismat – Scented Candle (Grand Ood)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/qismat-scented-candle-grand-oud/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/Qismat-1.jpg",
+      "vendor": "Charm Natural",
+      "price": "PKR 3,300 PKR 2,600"
+    },
+    {
+      "title": "Ehsas – Scented Candle (Bakhoor)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/ehsaas-scented-candle-bakhoor/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/05/Ehsaas-1.jpg",
+      "vendor": "Charm Natural",
+      "price": "PKR 3,300 PKR 2,600"
+    },
+    {
+      "title": "Lavender Hand &amp; Nail Cream",
+      "url": "window.location.href=\"https://pakistancreates.com/product/lavender-hand-nail-cream/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/Lavender-Hand-amp-Nail-Cream.jpg",
+      "vendor": "Charm Natural",
+      "price": "PKR 900 PKR 600"
+    },
+    {
+      "title": "Wrinkled velvet",
+      "url": "window.location.href=\"https://pakistancreates.com/product/wrinkled-velvet/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Wrinkled-velvet.jpg",
+      "vendor": "res_ourney",
+      "price": "PKR 2,500"
+    },
+    {
+      "title": "Islamic Fridge Magnets",
+      "url": "window.location.href=\"https://pakistancreates.com/product/islamic-fridge-magnets/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/IMG_20211207_205405_084.jpg",
+      "vendor": "The Art Cave",
+      "price": "PKR 450"
+    },
+    {
+      "title": "3 Tier Dry fruit tray",
+      "url": "window.location.href=\"https://pakistancreates.com/product/3-tier-dry-fruit-tray/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/3-Tier-Dry-fruit-tray-1.jpg",
+      "vendor": "res_ourney",
+      "price": "PKR 5,500 PKR 5,200"
+    },
+    {
+      "title": "Blue Sequinned Vanity Tray",
+      "url": "window.location.href=\"https://pakistancreates.com/product/blue-sequinned-vanity-tray/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Blue-Sequinned-Vanity-Tray.jpg",
+      "vendor": "res_ourney",
+      "price": ""
+    },
+    {
+      "title": "&#8216;Little peonies&#8217;- Mini flower bouquet (Eid gift)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/mini-flower-bouquet/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2023/05/06220829/Untitled-design-1.jpg",
+      "vendor": "Craft a Happy Life",
+      "price": "PKR 2,500"
+    },
+    {
+      "title": "Spring Garden Shirt",
+      "url": "window.location.href=\"https://pakistancreates.com/product/spring-garden-shirt/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2021/12/Spring-garden-shirt-Custom.jpeg",
+      "vendor": "Sarah N Design Studio",
+      "price": "PKR 1,599"
+    },
+    {
+      "title": "Junk Mail",
+      "url": "window.location.href=\"https://pakistancreates.com/product/junk-mail/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2024/12/03221847/WhatsApp-Image-2024-12-03-at-10.16.21-PM.jpeg",
+      "vendor": "The Sunflower Girl",
+      "price": "PKR 500 PKR 300"
+    },
+    {
+      "title": "Harry Potter Quotes Banners",
+      "url": "window.location.href=\"https://pakistancreates.com/product/harry-potter-quotes-banners/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Harry-Potter-Quotes-Banners.jpg",
+      "vendor": "Craft a Happy Life",
+      "price": "PKR 250"
+    },
+    {
+      "title": "Line art coasters",
+      "url": "window.location.href=\"https://pakistancreates.com/product/line-art-coasters/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Line-art-coasters-1.jpg",
+      "vendor": "res_ourney",
+      "price": "PKR 1,800 PKR 1,500"
+    },
+    {
+      "title": "Color Play Mug",
+      "url": "window.location.href=\"https://pakistancreates.com/product/color-play-mug/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/01/Color-play-Mug.jpeg",
+      "vendor": "Naqsh by Hunar",
+      "price": "PKR 1,000"
+    },
+    {
+      "title": "Delicate Mandala Art Hand-Painted Glass",
+      "url": "window.location.href=\"https://pakistancreates.com/product/delicate-mandala-art-hand-painted-glass/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/02/9-4.jpg",
+      "vendor": "Naqsh by Hunar",
+      "price": "PKR 700"
+    },
+    {
+      "title": "Cosy Birdies Stickers",
+      "url": "window.location.href=\"https://pakistancreates.com/product/cosy-birdies-stickers/\"",
+      "image": "https://pcreate-space.sgp1.cdn.digitaloceanspaces.com/2022/03/20210813_134923.jpg",
+      "vendor": "Sheepish Artist",
+      "price": "PKR 250 PKR 200"
+    }
+  ],
+  "latest_products": [
+    {
+      "title": "Crochet Fingerless Gloves",
+      "url": "window.location.href=\"https://pakistancreates.com/product/crochet-fingerless-gloves-4/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2026/01/15062535/1_20260115_062459_0000.jpg",
+      "vendor": "Dazzling Threads",
+      "price": "PKR 1,250"
+    },
+    {
+      "title": "Raining Autumn Leaves",
+      "url": "window.location.href=\"https://pakistancreates.com/product/raining-autumn-leaves/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/22215526/3E1B3828-9C4F-4118-B7C1-8A5A81935F3A.jpeg",
+      "vendor": "Sam Paints In Oil",
+      "price": "PKR 30,000 PKR 25,000"
+    },
+    {
+      "title": "Sutrangi Cross Body",
+      "url": "window.location.href=\"https://pakistancreates.com/product/sutrangi-cross-body/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105856/Sling-.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,500"
+    },
+    {
+      "title": "Key Holder",
+      "url": "window.location.href=\"https://pakistancreates.com/product/key-holder-2/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/07095732/WhatsApp-Image-2025-11-04-at-18.17.48_75621cc3.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,750"
+    },
+    {
+      "title": "Read Ease Book Holder",
+      "url": "window.location.href=\"https://pakistancreates.com/product/read-ease-book-holder/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/07095612/WhatsApp-Image-2025-11-05-at-10.24.14_2fe3bb14.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 2,200"
+    },
+    {
+      "title": "Hand Puppets (Set of 5)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/hand-puppets-set-of-5/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/07095449/Hand-Puppet-set-1.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,200"
+    },
+    {
+      "title": "Fusion Bag",
+      "url": "window.location.href=\"https://pakistancreates.com/product/fusion-bag/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105731/New-Bag-pic-.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,500"
+    },
+    {
+      "title": "Rangrez Tote",
+      "url": "window.location.href=\"https://pakistancreates.com/product/rangrez-tote/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105603/Rangrez-Bag-Pic-.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,800"
+    },
+    {
+      "title": "Loom Note &#8211; Laptop Bag",
+      "url": "window.location.href=\"https://pakistancreates.com/product/loom-note-laptop-bag/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27105125/Loom-Note.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,000"
+    },
+    {
+      "title": "Cosmetic Bag ( Medium)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/cosmetic-bag-medium/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27103124/bag.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,200"
+    },
+    {
+      "title": "Bohemian Storage Bag ( Square)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/bohemian-storage-bag-square/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27103324/large-cosmetic-bag-.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 1,200"
+    },
+    {
+      "title": "Cosmetic Bag ( Small)",
+      "url": "window.location.href=\"https://pakistancreates.com/product/cosmetic-bag-small/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/10/27103022/WhatsApp-Image-2025-10-24-at-12.01.14_5e880e3d.jpg",
+      "vendor": "Alif Laila",
+      "price": "PKR 850"
+    },
+    {
+      "title": "Undated Weekly Journals",
+      "url": "window.location.href=\"https://pakistancreates.com/product/undated-weekly-journals/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/06014228/7.jpg",
+      "vendor": "Art By Taqwa",
+      "price": "PKR 5,300"
+    },
+    {
+      "title": "Peachtober I Stickers",
+      "url": "window.location.href=\"https://pakistancreates.com/product/peachtober-i-stickers/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/06023637/IMG-20251206-WA0053.jpg",
+      "vendor": "Art By Taqwa",
+      "price": "PKR 500"
+    },
+    {
+      "title": "Greeting Cards Set of 5",
+      "url": "window.location.href=\"https://pakistancreates.com/product/greeting-cards-set-of-5/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/12/06032057/card-set.jpg",
+      "vendor": "Art By Taqwa",
+      "price": "PKR 1,750"
+    },
+    {
+      "title": "PawPal Markie &#8211; Polymer Clay Bookmark",
+      "url": "window.location.href=\"https://pakistancreates.com/product/pawpal-markie-polymer-clay-bookmark/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/02132602/122.jpg",
+      "vendor": "Craft a Happy Life",
+      "price": "PKR 2,000"
+    },
+    {
+      "title": "Color Me Proud &#8211; Graduation Gift",
+      "url": "window.location.href=\"https://pakistancreates.com/product/color-me-proud-graduation-gift/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/02134612/123-1.jpg",
+      "vendor": "Craft a Happy Life",
+      "price": "PKR 15,000"
+    },
+    {
+      "title": "Cups of Togetherness &#8211; Matching Keychains",
+      "url": "window.location.href=\"https://pakistancreates.com/product/cups-of-togetherness-matching-keychains/\"",
+      "image": "https://pcreate-space.sgp1.digitaloceanspaces.com/2025/11/02135425/18.jpg",
+      "vendor": "Craft a Happy Life",
+      "price": "PKR 4,000"
+    }
+  ]
+}
